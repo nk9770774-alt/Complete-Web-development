@@ -1,0 +1,51 @@
+a{
+    color:rgb(239, 55, 9);
+}
+p{
+    color:rgb(7, 7, 231);
+}
+a+p{
+    color:rgb(22, 233, 11);
+}
+a~p{
+    color:rgb(255, 0, 30);
+}
+h1:hover{
+    color:rgb(38, 255, 0);
+    background-color: red;
+}
+#Nitin:hover{
+    color:rgb(222, 246, 10);
+    background-color: rgb(25, 195, 229);
+}
+li:hover{
+    color:red;
+    /* background-color:chartreuse; */
+}
+li:first-child{
+    color:green;
+}
+li:last-child{
+    color:green;
+}
+li:nth-child(2n+1){
+    /* 2n,n,3n,4n */
+    color:green;
+}
+h2::after{
+    content:" Sahab";
+}
+h2::before{
+    content:"Hii ";
+}
+h2::first-letter{
+    color:blue;
+}
+/* ::selection{
+    color:brown;
+    background-color: red;
+} */
+h2::selection{
+    color:brown;
+    background-color: red;
+}
