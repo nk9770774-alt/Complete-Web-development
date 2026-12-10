@@ -1,0 +1,35 @@
+h2{
+    color:rgb(139, 35, 236);
+    background-color: aqua;
+}
+h1{
+    color:chocolate;
+    background-color: rgb(22, 210, 66);
+}
+.Hello{
+    color:crimson;
+    background-color: orange;
+}
+.hello{
+    color:brown;
+    background-color: rgb(255, 0, 0);
+}
+#bye{
+    color:orangered;
+    background-color: rgb(211, 247, 5);
+}
+*{
+    color:orange;
+    background-color:rgb(12, 12, 12)
+}
+.hello3{
+    background-color: blue;
+}
+.rakhi{
+    color:aliceblue;
+}
+/* div>p{ */
+div, p{
+    color: rgb(255, 0, 43);
+}
+
